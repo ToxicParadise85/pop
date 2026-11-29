@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Watch Video</title>
 
 <style>
@@ -14,12 +15,12 @@
 }
 
 body {
-    background: #ffffff;
+    background: white;
     font-family: Arial, sans-serif;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
     padding: 20px;
 }
 
@@ -28,14 +29,23 @@ body {
     max-width: 650px;
 }
 
+.heading {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #111;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
 .thumbnail {
     position: relative;
+    display: block;
     width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
     border-radius: 12px;
     cursor: pointer;
-    display: block;
     background: #222;
 }
 
@@ -58,7 +68,7 @@ body {
     transform: translate(-50%, -50%);
     width: 75px;
     height: 75px;
-    background: rgba(255, 0, 0, 0.95);
+    background: red;
     border-radius: 50%;
     display: flex;
     justify-content: center;
@@ -85,12 +95,13 @@ body {
 
 <div class="video-container">
 
+    <h1 class="heading">WATCH VIDEO</h1>
+
     <a class="thumbnail"
-       href="https://cdn.aceimg.com/bk1SQpQEP.png"
+       href=""
        target="_blank"
        rel="noopener noreferrer">
 
-        <!-- GANTI LINK FOTO THUMBNAIL -->
         <img src="https://cdn.aceimg.com/bk1SQpQEP.png"
              alt="Video Thumbnail">
 
